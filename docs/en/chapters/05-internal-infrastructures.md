@@ -4,7 +4,7 @@
 
 - https://librairie.ademe.fr/produire-autrement/6105-methodological-standard-for-theenvironmental-assessment-of-datacenter-it-hosting-services-and-cloud-services.html
 - https://librairie.ademe.fr/produire-autrement/6104-methodological-standard-for-theenvironmental-assessment-of-a-corporate-lan-and-telephony-services.html
-- https://alliancegreenit.org/datacenter-maitriser-et-optimiser-son-impactenvironnemental
+- https://alliancegreenit.org/datacenter-maitriser-et-optimiser-son-impact-environnemental
 - https://alliancegreenit.org/gt-data-center
 
 ***Important**: the following evaluation has been designed for a Data Centre owner. If the organisation is an end client that does not own a Data Centre, it can be used to evaluate the maturity of this client in requesting the information from the owners of the Data Centres it uses.*
@@ -28,7 +28,7 @@ The Design phase is a critical step that defines a large part of the environment
 |---|---|---|
 | The Data Centre owner has taken into account its energy, environmental and societal performance during the call for tender and the design phase, including the location. For example: installation on land that had already been developed, proximity to demand for warm air (offices, swimming pools, etc.), choice of eco-responsible materials. | P1 | 3 |
 | The Data Centre owner shall indicate if its data centre conforms to environmental buildings standards such as BREAM or LEED. | P1 | 3 |
-| The Data centre owner knows and complies with the European regulation about reporting: https://ec.europa.eu/info/law/better-regulation/have-yoursay/initiatives/13818-Data-centres-in-Europe-reportingscheme_en | P1 | 3 |
+| The Data centre owner knows and complies with the European regulation about reporting: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13818-Data-centres-in-Europe-reporting-scheme_en | P1 | 3 |
 | The Data centre owner must indicate its action plan for compliance with national regulations for performance. Example: “Décret Tertiaire” in France. | P1 | 3 |
 | The Data Centre owner is able to communicate a PUE and the methodology that was adopted for its computation (ISO standard, for example). The means and granularity of measurement must be communicated, specifying real measures, the source of consumption measured (cooling, electrical losses, lighting, warming of oil for diesel generators, etc.) and estimations when measurements are not available. For example, the EN 50600-4-2 standard defines different level of PUE according to data availability: PUE1, PUE2, PUE3. | P1 | 3 |
 | Referring to the ADEME PCR “Methodological standard for the environmental assessment of Datacenter IT hosting services and cloud services”, the communication of other indicators is also requested: WUE, CUE, ERF and REF. These indicators are mandatory to prevent impacts transfer for example from Energy/GHG emissions impacts to water impacts by using evaporative cooling technologies. | P1 | 3 |
