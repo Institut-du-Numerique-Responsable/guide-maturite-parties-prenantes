@@ -97,7 +97,7 @@ As a CSP operates Data Centres and is connected to its client through its LAN an
 | Global consumption (energy, water, refrigerant gas leakages) must be reported at least quarterly in order to avoid drifts. | P1 | 1.5 |
 | The Data Center owner shall indicate how many times the data or systems are duplicated for back-up and security policy. | P1 | 1.5 |
 | The CSP shall indicate whether its data centre conforms to environmental building standards, such as BREAM or LEED. | P2 | 1 |
-| The CSP knows and respects European regulation about reporting: https://ec.europa.eu/info/law/better-regulation/have-yoursay/initiatives/13818-Data-centres-in-Europe-reportingscheme_en | P2 | 1 |
+| The CSP knows and respects European regulation about reporting: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13818-Data-centres-in-Europe-reporting-scheme_en | P2 | 1 |
 | The PUE is declared with information that enables the estimation of performance: location (or external annual average temperature), Tiering level (for security, as defined by the Uptime Institute), the age of the Data Centre, the IT load (proportion of real power used for IT including network and servers, compared to the maximum capacity). | P2 | 1 |
 | Data centers are designed for a maximum external air temperature. This information must be declared in order to anticipate any degradation of operational security induced by global warming. | P2 | 1 |
 | The PUE shall be declared with a reference curve - PUE as a function of IT load – in order to enable comparison of measured values to theoretical ones (corrected from external temperature effects). | P2 | 1 |

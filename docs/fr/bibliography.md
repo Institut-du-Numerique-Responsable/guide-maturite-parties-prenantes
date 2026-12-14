@@ -73,7 +73,7 @@ ADEME: Responsabilité Elargie du Producteur (REP)
 
 **Règlement sur l’écoconception pour des produits durables en anglais**
 
-<https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/ecodesign-sustainable-products-regulation_en>
+<https://eur-lex.europa.eu/eli/reg/2024/1781/oj>
 
 **Devoir de vigilance** **en matière de durabilité des entreprises en anglais**
 

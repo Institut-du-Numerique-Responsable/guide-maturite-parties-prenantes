@@ -6,7 +6,7 @@ The links hereafter were verified in November 2024.
 
 **United Nations Trade & Development report on digital economy** https://unctad.org/publication/digital-economy-report-2024
 
-**New RGESN in English – Open reference for best practices in Eco-design of Digital Services (78 best practices – 8 families):** https://www.arcep.fr/uploads/tx_gspublication/general_policy_framework_for_the_ecodesign_of_d igital_services_version_2024.pdf
+**New RGESN in English – Open reference for best practices in Eco-design of Digital Services (78 best practices – 8 families):** https://en.arcep.fr/uploads/tx_gspublication/general_policy_framework_for_the_ecodesign_of_digital_services_version_2024.pdf
 
 **Critical analysis done by « webvert » (in French):** https://www.lewebvert.fr/blog/categories/sensibilisation/
 
@@ -14,9 +14,9 @@ The links hereafter were verified in November 2024.
 
 **Scientific article from Aiste Rugevicuite & Vincent Courboulay:** https://www.researchgate.net/publication/380036684_Empowering_Organisations_for_Sustainable _Digitalization_a_Corporate_Digital_Responsibility_Maturity_Model_Approach
 
-**SDIA publication** https://sdialliance.org/blog/sdia-and-tco-development-to-develop-a-sustainability-certification-forcloud-infrastructure/
+**SDIA publication** https://sdialliance.org/blog/sdia-and-tco-development-to-develop-a-sustainability-certification-for-cloud-infrastructure/
 
-**CIGREF: technical spec for trusted cloud** https://www.cigref.fr/technical-specifications-booklet-tsb-to-be-integrated-in-a-request-forproposal-for-trusted-cloud-solutions
+**CIGREF: technical spec for trusted cloud** https://www.cigref.fr/technical-specifications-booklet-tsb-to-be-integrated-in-a-request-for-proposal-for-trusted-cloud-solutions
 
 **ADEME: PCR cloud & data centres** https://librairie.ademe.fr/produire-autrement/6105-methodological-standard-for-theenvironmental-assessment-of-datacenter-it-hosting-services-and-cloud-services.html
 
@@ -24,14 +24,14 @@ The links hereafter were verified in November 2024.
 
 ADEME: extended responsibility of producers (ERP) https://syderep.ademe.fr/public/home
 
-**Guide of best practices in Sustainable IT (in French)** https://ecoresponsable.numerique.gouv.fr/docs/2023/guide-de-bonnes-pratiques-numeriqueresponsable-version-1.pdf
+**Guide of best practices in Sustainable IT (in French)** https://ecoresponsable.numerique.gouv.fr/docs/2023/guide-de-bonnes-pratiques-numerique-responsable-version-1.pdf
 
-**Massive Open On line Course (MOOC) and trainings** https://www.fun-mooc.fr/en/courses/environmental-impacts-of-digital-technologies/ https://www.isit-academy.org/
+**Massive Open On line Course (MOOC) and trainings** https://www.fun-mooc.fr/en/courses/environmental-impacts-of-digital-technologies/ https://isit-academy.org/
 
 **AGIT**
 
 - **Guide for ecolabels relative to IT equipment** https://alliancegreenit.org/livre-blanc-guide-des-labels-rse-numerique-responsable
-- **Data Centre management** https://alliancegreenit.org/datacenter-maitriser-et-optimiser-son-impactenvironnemental
+- **Data Centre management** https://alliancegreenit.org/datacenter-maitriser-et-optimiser-son-impact-environnemental
 - https://alliancegreenit.org/gt-data-center
 
 **Accessibility reference guides**
@@ -40,7 +40,7 @@ ADEME: extended responsibility of producers (ERP) https://syderep.ademe.fr/publi
 - **WCAG**: https://www.w3.org/WAI/standards-guidelines/
 - **Correspondence matrix between two standards:** https://design.numerique.gouv.fr/assets/pdf/RGAA4_vs_WCAG2.1.pdf
 
-**European regulation on ecodesign of sustainable products** https://commission.europa.eu/energy-climate-change-environment/standards-tools-andlabels/products-labelling-rules-and-requirements/ecodesign-sustainable-productsregulation_en
+**European regulation on ecodesign of sustainable products** https://eur-lex.europa.eu/eli/reg/2024/1781/oj
 
 **European regulation on Due Diligence** https://commission.europa.eu/business-economy-euro/doing-business-eu/sustainability-duediligence-responsible-business/corporate-sustainability-due-diligence_en
 
