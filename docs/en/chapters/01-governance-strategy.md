@@ -34,13 +34,13 @@ Sustainable IT, in an organisation, cannot be the initiative of a single employe
 
 ### Rationale
 
-As for any strategic topic, the continuity of the action plan must be ensured, even if people leading the initiative change position. Moreover, people who work on a strategic topic must benefit from fair recognition and should be encouraged to remain inside the organisation. A rate of turnover of people working on Sustainable IT higher than that of the rest of the organisation should trigger a warning, especially if they leave the organisation.
+As for any strategic topic, the continuity of the action plan must be ensured, even if people leading the initiative change position. Moreover, people who work on a strategic topic must benefit from fair recognition and should be encouraged to remain inside the organisation. Working on Sustainable IT should not lead to higher job mobility or resignation rates than in the rest of the organisation, out of frustration or for lack of career prospects. Such a gap should trigger a warning, especially if these people leave the organisation.
 
 ### Evaluation criteria
 
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 17 points) |
 |---|---|---|
-| HR development team surveys show that the careers of people working on Sustainable IT evolve in a way like that of other engineers or executives, and that turnover is not induced by higher a rate of departure from the organisation. | P1 | 9 |
+| HR development team surveys show that the careers of people working on Sustainable IT evolve in a way like that of other engineers or executives, and that working on these topics does not lead to higher job mobility or resignation rates (out of frustration or a stalled career). | P1 | 9 |
 | Integrity in the approach results in long-term engagements in the roadmap, with priorities that do not change too frequently in order to ensure the coherency and objectivity of the results that are monitored even if the organisation changes. The priorities cover the whole scope of environmental and social impacts: energy, GHG emissions, water consumption, resource depletion, digital inclusion and not only one of them for one year and another for another year. | P1 | 8 |
 
 ## 1.3 How have you structured the operational governance of your Sustainable IT strategy? {#q1-3}

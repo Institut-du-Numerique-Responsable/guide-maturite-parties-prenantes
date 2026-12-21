@@ -34,13 +34,13 @@ Le numérique responsable, dans une organisation, ne peut pas être l'initiative
 
 ### Raison d'être
 
-Comme pour tout sujet stratégique, la continuité du plan d'action doit être assurée, même si les personnes à l'origine de l'initiative changent de poste. En outre, les personnes qui travaillent sur un sujet stratégique doivent bénéficier d'une juste reconnaissance et être encouragées à rester au sein de l'organisation. Un taux de rotation des personnes travaillant sur le numérique responsable supérieur à celui du reste de l'organisation doit déclencher une alerte, surtout si ces personnes quittent l'organisation.
+Comme pour tout sujet stratégique, la continuité du plan d'action doit être assurée, même si les personnes à l'origine de l'initiative changent de poste. En outre, les personnes qui travaillent sur un sujet stratégique doivent bénéficier d'une juste reconnaissance et être encouragées à rester au sein de l'organisation. Travailler sur le numérique responsable ne doit pas entraîner une mobilité de poste ou un taux de démission plus élevés que dans le reste de l'organisation, par frustration ou faute de perspectives de carrière. Un tel écart doit déclencher une alerte, surtout si ces personnes quittent l'organisation.
 
 ### Critères d'évaluation
 
 | Critère d'évaluation | Priorité recommandée | Pondération proposée (total = 17 points) |
 |---|---|---|
-| Les enquêtes de l'équipe des ressources humaines montrent que les carrières des personnes travaillant dans le domaine du numérique responsable évoluent de la même manière que les autres ingénieurs ou cadres, et que la rotation n'est pas induite par un taux de départ plus élevé de l'organisation. | P1 | 9 |
+| Les enquêtes de l'équipe des ressources humaines montrent que les carrières des personnes travaillant dans le domaine du numérique responsable évoluent de la même manière que celles des autres ingénieurs ou cadres, et que le fait de travailler sur ces sujets n'induit pas une mobilité de poste ou un taux de démission plus élevés (par frustration ou faute de perspectives de carrière). | P1 | 9 |
 | L'intégrité de l'approche se traduit par des engagements à long terme dans la feuille de route, avec des priorités qui ne changent pas trop fréquemment afin de garantir la cohérence et l'objectivité des résultats qui sont contrôlés même si l'organisation change. Les priorités couvrent l'ensemble des impacts environnementaux et sociaux : énergie, émissions de gaz à effet de serre, consommation d'eau, épuisement des ressources, inclusion numérique, et pas seulement l'une d'entre elles pour une année et une autre pour une autre année. | P1 | 8 |
 
 ## 1.3 Comment avez-vous structuré la gouvernance opérationnelle de votre stratégie de numérique responsable ? {#q1-3}
@@ -58,7 +58,7 @@ Une fois que la direction générale a validé une initiative en matière de num
 | Les impacts RSE doivent être encouragés par une approche ROII (Return On Investment and Impacts). Actuellement, les impacts environnementaux et sociétaux négatifs d'un produit ou d'un service ont rarement des conséquences économiques. Par exemple, le prix d'un équipement informatique ne reflète pas son empreinte environnementale et sociétale. Les impacts devraient être considérés comme un investissement à rembourser. | P2 | 3 |
 | L'initiative numérique responsable doit être gérée par une équipe transversale. Cette équipe est en mesure de répondre aux questions des employés ou des parties prenantes (adresse électronique générique, FAQ, site web, par exemple). | P2 | 3 |
 | Le numérique responsable doit disposer de moyens spécifiques, notamment d'un budget et de ressources. Il est recommandé d'intégrer cette équipe dans le département de la gouvernance ou de la placer sous la responsabilité du DSI. | P2 | 3 |
-| Les indicateurs du numérique responsable doivent être cohérents avec la politique du SGE, sa certification et la gouvernance informatique : ils doivent comprendre des objectifs spécifiques, faire l'objet d'une revue au moins annuelle avec la direction générale et être définis au niveau du département informatique. | P2 | 2 |
+| Les indicateurs du numérique responsable doivent être cohérents avec la politique du SGE, sa certification et la gouvernance informatique : ils doivent comprendre des objectifs spécifiques, faire l'objet d'une revue au moins annuelle avec la direction générale et être définis au niveau de la direction informatique. | P2 | 2 |
 | L'initiative est gérée au niveau international (le cas échéant). | P3 | 1 |
 
 ## 1.4 Comment intégrer le numérique responsable dans la gestion des risques de l'organisation ? {#q1-4}

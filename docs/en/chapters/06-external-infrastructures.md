@@ -33,7 +33,7 @@ Many digital policies encourage to “move to cloud” for different technical a
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 10 points) |
 |---|---|---|
 | Emissions under all scopes (1, 2, 3 of the GHG Protocol) are requested from the cloud providers (or provided by the organisation, if it is a CSP). | P1 | 3 |
-| The reporting requested (or provided) must include not only GHG emissions (including fugitive emissions of coolant, for example), but also other environmental impacts:<br>• Water consumption and WUE indicator.<br>• CO₂ equivalent emissions and CUE indicator.<br>• Depletion of mineral abiotic resources.<br>• Primary Energy consumption.<br>• Land use.<br>• And other relevant impacts necessary to evaluate impacts on biodiversity, in line with CSRD: acidification of soils and water, eutrophication, etc. | P1 | 3 |
+| The reporting requested (or provided) must include not only GHG emissions (including fugitive emissions of refrigerants, for example), but also other environmental impacts:<br>• Water consumption and WUE indicator.<br>• Greenhouse gas emissions in CO₂ equivalent and CUE indicator.<br>• Depletion of mineral abiotic resources.<br>• Primary Energy consumption.<br>• Land use.<br>• And other relevant impacts necessary to evaluate impacts on biodiversity, in line with CSRD: acidification of soils and water, eutrophication, etc. | P1 | 3 |
 | The evaluation of the environmental footprint of the organisation takes into account all the different types of cloud services that it uses or provides: IaaS, PaaS, SaaS, CaaS, etc. | P2 | 2 |
 | The CSP is asked to respect the EU Code of Conduct for Data Centres, with proven engagement (signature on the charter). | P2 | 2 |
 
@@ -47,7 +47,7 @@ Reported data must help the clients to measure the footprint of the services the
 
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 10 points) |
 |---|---|---|
-| Input data for a Life Cycle Assessment of any digital service that uses cloud must be requested of the CSP (or provided by the CSP). For example:<br>• How many times the data is duplicated (as a function of the SLA level, if needed).<br>• Average lifetime of servers and other IT equipment.<br>• Inventory of infrastructures used by data centres (chillers, electrical converters, diesel generators, stored fuel, etc.).<br>• Lifetime of the data centres and their infrastructures.<br>• Annual consumptions of energy, water, and coolant are provided.<br>• Performance of the Data Centre (PUE/WUE/CUE).<br>• Inventory of IT equipment used to deliver the cloud services.<br>• Type of servers (CPU/RAM) used in the service.<br>• Is equipment refurbished or not?<br>• The footprint of the servers and other IT equipment must be declared with a specific LCA provided by equipment suppliers.<br>• Quantity of e-Waste/WEEE generated each year. | P1 | 10 |
+| Input data for a Life Cycle Assessment of any digital service that uses cloud must be requested of the CSP (or provided by the CSP). For example:<br>• How many times the data is duplicated (as a function of the SLA level, if needed).<br>• Average lifetime of servers and other IT equipment.<br>• Inventory of infrastructures used by data centres (chillers, electrical transformers, diesel generators, stored fuel, etc.).<br>• Lifetime of the data centres and their infrastructures.<br>• Annual consumptions of energy, water and refrigerants are provided.<br>• Performance of the Data Centre (PUE/WUE/CUE).<br>• Inventory of IT equipment used to deliver the cloud services.<br>• Type of servers (CPU/RAM) used in the service.<br>• Is equipment refurbished or not?<br>• The footprint of the servers and other IT equipment must be declared with a specific LCA provided by equipment suppliers.<br>• Quantity of WEEE generated each year. | P1 | 10 |
 
 ## 6.3 What is the CSP’s renewable energy policy? What is the transparency and traceability level of its GHG reporting in respect of its renewable energy purchases? {#q6-3}
 
@@ -101,7 +101,7 @@ As a CSP operates Data Centres and is connected to its client through its LAN an
 | The PUE is declared with information that enables the estimation of performance: location (or external annual average temperature), Tiering level (for security, as defined by the Uptime Institute), the age of the Data Centre, the IT load (proportion of real power used for IT including network and servers, compared to the maximum capacity). | P2 | 1 |
 | Data centers are designed for a maximum external air temperature. This information must be declared in order to anticipate any degradation of operational security induced by global warming. | P2 | 1 |
 | The PUE shall be declared with a reference curve - PUE as a function of IT load – in order to enable comparison of measured values to theoretical ones (corrected from external temperature effects). | P2 | 1 |
-| This curve shall have been verified at the delivery of the Data Centre, using variable resistances in place of servers in the bays. The measure should be done with an external temperature representative of an average annual air temperature. | P2 | 1 |
+| This curve shall have been verified at the delivery of the Data Centre, using variable resistances in place of servers in the bays. The measure should be done with an external temperature representative of an average annual air temperature. Two measurements are needed: one with free cooling enabled and one with free cooling inhibited; without the second one, the performance of the chillers is not verified. | P2 | 1 |
 | The conclusions of regulatory energy audits shall be declared to clients with proof that they are used to define the masterplan for the rationalization of the pool of data centers. | P2 | 1 |
 | The CSP initiative has been endorsed in a public engagement. E.g. signature on EU Code of Conduct (for Data Centre). | P3 | 0.25 |
 | The CSP initiative is also extended to its stakeholders and suppliers. | P3 | 0.25 |
@@ -127,7 +127,7 @@ As a CSP operates Data Centres and is connected to its client through its LAN an
 | Relevant eco-labels must be requested in the Calls for Tender for servers. EPEAT, TCO are recommended. 80+ and Energy star, which consider only energy performance are not sufficient. It is highly recommended to request a label of type 1 as defined in the ISO14024 standard. | P1 | 1.75 |
 | The DPP (Digital Product Passport) is requested and considered in the selection process. It must be produced in conformance with the framework of the DPP EU regulation published on the 13th of June 2024 “setting of eco-design requirements for sustainable products”. | P1 | 1.75 |
 | The Configuration Management Databases (CMDB) used to manage the allocation of servers, and the digital services, must cover all servers and link digital services to the hardware used to operate them. It must be up to date. | P1 | 1.75 |
-| Unused machines and virtual machines must be identified and their detection shall trigger a decommissioning process, involving end users. | P1 | 1.75 |
+| Unused physical and virtual machines must be identified and their detection shall trigger a decommissioning process, involving end users. | P1 | 1.75 |
 | The lifespan of servers must be known and declared. | P1 | 1.75 |
 | ASHRAE standards (A3 minimum, and A4 highly recommended) shall be requested in order to enable a higher temperature in cold aisle containment, and a wider range of humidity. | P2 | 0.5 |
 | Urbanization must be done to avoid hot points that will require a reduction of setting of blown cold air. | P2 | 0.5 |
@@ -135,7 +135,7 @@ As a CSP operates Data Centres and is connected to its client through its LAN an
 | Virtualization of servers shall be deployed, and the virtualization rate shall be monitored. | P2 | 0.5 |
 | The use of refurbished servers shall be promoted. | P2 | 0.5 |
 | The CSP shall adopt scalability technologies and train its staff in them in order to enable the highest optimization of server usage. | P2 | 0.5 |
-| The lifespan of servers shall be at least 7 years and 10 years are possible and recommended. | P3 | 0.25 |
+| The lifespan of servers shall be at least 7 years; 10 years or more is possible and recommended, for example by assigning the oldest servers to the least critical services. | P3 | 0.25 |
 | The Data Center owner shall indicate how many times the network systems are duplicated for back-up and security policy. | P3 | 0.25 |
 
 A Wide Area Network (WAN) Service Provider is called an NSP in this chapter.
@@ -147,7 +147,7 @@ A Wide Area Network (WAN) Service Provider is called an NSP in this chapter.
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 6 points) |
 |---|---|---|
 | Emissions under all scopes (1, 2 and 3 of the GHG Protocol) are requested from the NSP (or provided by the organisation if it is an NSP). | P1 | 3 |
-| The reporting requested (or provided) must include not only GHG emissions (including fugitive emissions of coolant, for example), but also other environmental impacts:<br>• Water consumption and WUE indicator<br>• CO₂ equivalent emissions and CUE indicator<br>• Depletion of mineral abiotic resources<br>• Primary Energy consumption<br>• Land use.<br>• And other relevant impacts necessary to evaluate impacts on biodiversity, in line with CSRD: acidification of soils and water, eutrophication, etc. | P1 | 3 |
+| The reporting requested (or provided) must include not only GHG emissions but also other environmental impacts:<br>• Water consumption<br>• Greenhouse gas emissions in CO₂ equivalent<br>• Depletion of mineral abiotic resources<br>• Primary Energy consumption<br>• Land use.<br>• And other relevant impacts necessary to evaluate impacts on biodiversity, in line with CSRD: acidification of soils and water, eutrophication, etc. | P1 | 3 |
 
 ## 6.9 How does the NSP provide LCA input data? {#q6-9}
 
@@ -155,7 +155,7 @@ A Wide Area Network (WAN) Service Provider is called an NSP in this chapter.
 
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 3 points) |
 |---|---|---|
-| Input data for a Life Cycle Assessment of any digital service that uses WAN must be requested of the NSP (or provided by the NSP). For example:<br>• Average lifetime of network equipment.<br>• Inventory of infrastructures used by the network (wires, fiber)<br>• Annual consumptions of energy, water and coolant, are provided.<br>• Inventory of IT equipment used to deliver the network services.<br>• Bandwidth used to deliver the services.<br>• Is equipment refurbished or not?<br>• The footprint of the network equipment shall be declared with specific LCAs provided by equipment suppliers.<br>• Quantity of e-Waste/WEEE generated each year. | P1 | 3 |
+| Input data for a Life Cycle Assessment of any digital service that uses WAN must be requested of the NSP (or provided by the NSP). For example:<br>• Average lifetime of network equipment.<br>• Inventory of infrastructures used by the network (wires, fiber)<br>• Annual consumptions of energy and water are provided.<br>• Inventory of IT equipment used to deliver the network services.<br>• Bandwidth used to deliver the services.<br>• Is equipment refurbished or not?<br>• The footprint of the network equipment shall be declared with specific LCAs provided by equipment suppliers.<br>• Quantity of WEEE generated each year. | P1 | 3 |
 
 ## 6.10 What is the NSP’s renewable energy policy? What is the transparency and traceability level on its GHG reporting in respect of renewable energy purchase? {#q6-10}
 
@@ -174,7 +174,7 @@ A Wide Area Network (WAN) Service Provider is called an NSP in this chapter.
 
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 9 points) |
 |---|---|---|
-| Relevant eco-labels are requested for selected network equipment. Currently TCO seems to be the only eco-label for network equipment. 80+ and Energy star, which consider only energy performance, are not sufficient. It is highly recommended to ask for a label of type 1 as defined in the ISO14024 standard. | P1 | 3 |
+| Relevant eco-labels are requested for selected network equipment. EPEAT, a type I eco-label that covers network equipment, is recommended. 80+ and Energy star, which consider only energy performance, are not sufficient. It is highly recommended to ask for a label of type 1 as defined in the ISO14024 standard. | P1 | 3 |
 | The consumption of electricity by network equipment should be drastically reduced when bandwidth is low (during nights and weekends). Proportional consumption with low threshold, deep sleeping modes. | P2 | 2 |
 | The lifespan of network equipment must be known and declared. | P2 | 2 |
 | The DPP (Digital Product Passport) is requested and considered in the selection process. It must conform to the framework of the DPP EU regulation published on 13th June 2024, “Setting of eco-design requirements for sustainable products”. | P3 | 1 |

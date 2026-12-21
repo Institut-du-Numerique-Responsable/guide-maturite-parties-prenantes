@@ -136,7 +136,7 @@
 
 **REP** : Responsabilité élargie du producteur (en anglais EPR)
 
-**RFI** : Request For Information - Demande d'information
+**RFI** : Request For Information - Demande d'information ; équivalent français : AMI, appel à manifestation d'intérêt
 
 **RFP** : Request For Proposal - Demande de proposition
 

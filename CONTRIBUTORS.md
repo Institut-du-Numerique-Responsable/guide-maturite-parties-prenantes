@@ -9,7 +9,7 @@ Les mainteneurs ajoutent ci-dessous chaque personne dont une contribution GitHub
 - Institut du Numérique Responsable (INR).
 - European Institutes for Sustainable IT (ISIT).
 
-## Révision
+## Relecteurs
 
 - AGIT – *Romuald Ribault*.
 - ADEME – *Thomas De Latour*.
@@ -72,4 +72,4 @@ Les mainteneurs ajoutent ci-dessous chaque personne dont une contribution GitHub
 
 ## Contributions via GitHub
 
-- *(à compléter)*
+- Sopra Steria – Emmanuel Laroche : relecture de l'édition 1.2 (novembre 2026).

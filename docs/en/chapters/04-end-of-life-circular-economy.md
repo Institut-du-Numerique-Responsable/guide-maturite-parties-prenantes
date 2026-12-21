@@ -45,7 +45,7 @@ With illegal trafficking of 70% of WEEE, despite the existing regulations, compl
 | The organisation is able to state the rate of reuse of its IT equipment after it has left the organisation. At least this information is requested from the manufacturer, the broker, the refurbishing organisation or the associations or organisations that receive equipment as gifts. KPI/OKR = Effective reuse rate. | P3 | 2 |
 | The organisation should request the effective recycling rate of equipment that cannot be reused. For recycling a bill of material is requested: for a quantity of returned equipment, how much plastic is recycled and how much metal is recycled (ideally by specific metal)? | P3 | 2 |
 | The organisation has launched initiatives to collect the WEEE (some types of WEEE) of its staff. | P3 | 3 |
-| The organisation is aware that WEEE is a real opportunity to promote local and circular economy. For example, Disable Friendly Companies (DFC) can carry out the collection of equipment. They are also able to perform tests of operations, repairs, or cleaning of memory | P3 | 3 |
+| The organisation is aware that WEEE is a real opportunity to promote local and circular economy. For example, Disable Friendly Companies (DFC) and work integration social enterprises can carry out the collection of equipment. They are also able to perform tests of operations, repairs, or cleaning of memory | P3 | 3 |
 
 ## 4.3 Which actions does the supplier take to reduce the quantity of WEEE that it generates? {#q4-3}
 

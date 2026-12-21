@@ -7,7 +7,7 @@
 ## Open questions
 
 - How do you take into account the environmental and societal footprint of the digital services that you develop or use, in your organisation?
-- Have you taken a specific initiative to tackle bloat software and fight obsolescence? On which eco-design and accessibility references is your initiative based?
+- Have you taken a specific initiative to tackle bloatware (or fatware) and fight obsolescence? On which eco-design and accessibility references is your initiative based?
 - How do you master multidisciplinary competences, and interdependencies, to raise synergies between cybersecurity, sustainable IT, architecture, quality and strategy? For example, considering Open Source.
 - How do you take into account specificities induced by data management and Artificial Intelligence?
 
@@ -27,9 +27,9 @@ The environmental footprint of IT is clearly due to equipment, but hardware has 
 | The footprint evaluation must conform to the Digital Services PCR and its specific derivatives. | P2 | 3 |
 | Reporting is done in line with CSRD at the level of digital service. | P2 | 3 |
 | Enterprise and IT architects are involved in the Sustainable IT initiative. | P2 | 3 |
-| A UX/UI team or competences exist in the organisation. They are always involved at the beginning of any new project or digital service development, as soon as the client requests. | P2 | 3 |
+| A UX/UI team or competences exist in the organisation. They are always involved at the beginning of any new project or digital service development, from the gathering of client requirements. | P2 | 3 |
 
-## 9.2 Have you taken a specific initiative to tackle bloat software and fight obsolescence? On which eco-design and accessibility references is your initiative based? {#q9-2}
+## 9.2 Have you taken a specific initiative to tackle bloatware (or fatware) and fight obsolescence? On which eco-design and accessibility references is your initiative based? {#q9-2}
 
 ### Rationale
 

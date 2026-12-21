@@ -2,6 +2,20 @@
 
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Les numéros suivent les versions du guide.
 
+## [Non publié]
+
+### Modifié
+- Relecture d'Emmanuel Laroche (Sopra Steria) du 6 novembre 2026, appliquée au français et, quand le sens l'exigeait, à l'anglais :
+  - équipements de réseau : EPEAT et les écolabels de type I (ISO 14024) remplacent la recommandation TCO (pages « Comment utiliser ce guide ? », 5.4 et 6.11) ;
+  - 1.2 : le critère sur la mobilité de poste et les démissions retrouve son sens (contresens sur « rotation ») ;
+  - 3.2 : l'ACV multicritères (simplifiée) passe avant le bilan carbone, qui reste le minimum à défaut ;
+  - 5.1 et 6.5 : la vérification de la courbe de PUE demande une mesure avec free-cooling et une mesure avec free-cooling inhibé ;
+  - 5.3 et 6.7 : durée de vie des serveurs de 10 ans ou plus ;
+  - 6.8 et 6.9 : WUE, CUE et fluides frigorigènes retirés des exigences réseau, sans objet pour un NSP ;
+  - « Pourquoi ce guide » : ajout du guide « Écoconception et cybersécurité » de Cyber4Tomorrow (Campus Cyber et Numeum) ;
+  - terminologie : direction informatique, relecteurs, AMI, mandataire, entreprises d'insertion (EI), fluides frigorigènes, transformateurs électriques, matériel ouvert (open hardware), communs numériques, obésiciel (bloatware ou fatware), discrimination de genre, référentiels ;
+  - coquilles et tournures (« Les Les », « bien qu'elles soient conformes », « Sur quels référentiels »).
+
 ## [1.2] – 2026-10-17
 
 ### Ajouté

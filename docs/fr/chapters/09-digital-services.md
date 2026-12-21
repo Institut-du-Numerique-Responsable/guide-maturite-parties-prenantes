@@ -7,7 +7,7 @@
 ## Questions ouvertes
 
 - Comment prenez-vous en compte l'empreinte environnementale et sociétale des services numériques que vous développez ou utilisez, dans votre organisation ?
-- Avez-vous pris des initiatives spécifiques pour lutter contre le développement de l'obésiciel (bloat software) et l'obsolescence ? Sur quelles référentiels d'écoconception et d'accessibilité s'appuie votre initiative ?
+- Avez-vous pris des initiatives spécifiques pour lutter contre le développement de l'obésiciel (bloatware ou fatware) et l'obsolescence ? Sur quels référentiels d'écoconception et d'accessibilité s'appuie votre initiative ?
 - Comment maîtriser les compétences multidisciplinaires et les interdépendances pour créer des synergies entre la cybersécurité, le numérique responsable, l'architecture, la qualité et la stratégie ? Par exemple, en considérant l'Open Source.
 - Comment prendre en compte les spécificités induites par la gestion des données et l'intelligence artificielle ?
 
@@ -27,9 +27,9 @@ L'empreinte environnementale des technologies de l'information est clairement du
 | L'évaluation de l'empreinte doit être conforme au PCR des services numériques et à ses dérivés spécifiques. | P2 | 3 |
 | Le reporting est réalisé conformément à la CSRD, au niveau du service numérique. | P2 | 3 |
 | Les architectes d'entreprise et les architectes informatiques participent à l'initiative numérique responsable. | P2 | 3 |
-| Une équipe ou des compétences UX/UI existent dans l'organisation. Elles sont toujours impliquées au début de tout nouveau projet ou développement de service numérique, dès que le client le demande. | P2 | 3 |
+| Une équipe ou des compétences UX/UI existent dans l'organisation. Elles sont toujours impliquées au début de tout nouveau projet ou développement de service numérique, dès le recueil des besoins des clients. | P2 | 3 |
 
-## 9.2 Avez-vous pris des initiatives spécifiques pour lutter contre le développement de l'obésiciel (bloat software) et l'obsolescence ? Sur quelles référentiels d'écoconception et d'accessibilité s'appuie votre initiative ? {#q9-2}
+## 9.2 Avez-vous pris des initiatives spécifiques pour lutter contre le développement de l'obésiciel (bloatware ou fatware) et l'obsolescence ? Sur quels référentiels d'écoconception et d'accessibilité s'appuie votre initiative ? {#q9-2}
 
 ### Raison d'être
 
@@ -61,7 +61,7 @@ Lors de la création d'un référentiel d'écoconception, on constate que certai
 |---|---|---|
 | Tous les services du département numérique de l'organisation contribuent à l'initiative de numérique responsable et à la réduction de l'empreinte des services numériques ; les compétences matérielles et logicielles sont représentées, y compris les équipes de cybersécurité et celles chargées de définir les niveaux de service (SLA). | P1 | 10 |
 | Les synergies entre la cybersécurité, la maintenabilité, le coût total de possession et la soutenabilité sont prises en compte dans les décisions techniques. La sécurité et la soutenabilité doivent tous les deux être prises en compte dès la conception et peuvent être fusionnées. Par exemple : disposer d'une CMDB à jour. | P2 | 8 |
-| Les possibilités de recours à l'Open Source sont envisagées afin de réduire la dépendance à l'égard de certains fournisseurs et d'accroître l'interopérabilité, la souveraineté et la résilience du département informatique. | P2 | 7 |
+| Les possibilités de recours à l'Open Source sont envisagées afin de réduire la dépendance à l'égard de certains fournisseurs et d'accroître l'interopérabilité, la souveraineté et la résilience de la direction informatique. | P2 | 7 |
 
 ## 9.4 Comment prendre en compte les spécificités induites par la gestion des données et l'intelligence artificielle ? {#q9-4}
 

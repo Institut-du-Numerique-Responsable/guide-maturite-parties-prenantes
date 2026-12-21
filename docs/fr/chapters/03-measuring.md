@@ -14,7 +14,7 @@
 
 ### Raison d'être
 
-Les rapports sur le développement durable des entreprises sont désormais une norme pour de nombreuses organisations, en particulier les grandes. De nouvelles réglementations, telles que la directive européenne sur la responsabilité des entreprises en matière de développement durable (CSRD), généraliseront ces obligations légales. En tant que partie intégrante d'une organisation mondiale, le département informatique doit assumer sa propre empreinte et s'engager dans ses propres actions d'atténuation, conformément à la stratégie globale.
+Les rapports sur le développement durable des entreprises sont désormais une norme pour de nombreuses organisations, en particulier les grandes. De nouvelles réglementations, telles que la directive européenne sur la responsabilité des entreprises en matière de développement durable (CSRD), généraliseront ces obligations légales. En tant que partie intégrante d'une organisation mondiale, la direction informatique doit assumer sa propre empreinte et s'engager dans ses propres actions d'atténuation, conformément à la stratégie globale.
 
 ### Critères d'évaluation
 
@@ -27,20 +27,20 @@ Les rapports sur le développement durable des entreprises sont désormais une n
 
 ### Raison d'être
 
-L'évaluation de toute empreinte environnementale et sociétale doit refléter les impacts globaux de l'organisation ou du département informatique, et la diversité de ces impacts avec leurs transferts potentiels dans la chaîne de valeur. Des méthodes d'évaluation systémique ont été mises au point à cette fin. Elles ont été appliquées aux équipements numériques ainsi qu'aux services numériques.
+L'évaluation de toute empreinte environnementale et sociétale doit refléter les impacts globaux de l'organisation ou de la direction informatique, et la diversité de ces impacts avec leurs transferts potentiels dans la chaîne de valeur. Des méthodes d'évaluation systémique ont été mises au point à cette fin. Elles ont été appliquées aux équipements numériques ainsi qu'aux services numériques.
 
 ### Critères d'évaluation
 
 | Critère d'évaluation | Priorité recommandée | Pondération proposée (total = 18 points) |
 |---|---|---|
 | Pour couvrir l'écosystème (parties prenantes), il est obligatoire de prendre en compte non seulement les impacts directs (consommation d'énergie, accessibilité), mais aussi les impacts indirects (généralement les plus importants, liés à l'exploitation minière, à la fabrication ou aux déchets électroniques). Exemple d'impacts indirects : les émissions de GES du scope 3, les toxicités et l'acidification du biotope dues à l'exploitation minière, ou les toxicités dues au recyclage des DEEE. | P1 | 4 |
-| Une méthodologie systémique doit être adoptée : il est fortement recommandé d'utiliser au moins le bilan carbone et l'ACV multicritères (simplifiée). | P1 | 3 |
+| Une méthodologie systémique doit être adoptée : il est recommandé d'utiliser l'ACV multicritères (simplifiée) ou, au moins et à défaut, le bilan carbone. | P1 | 3 |
 | Les spécificités du numérique doivent être prises en compte. Les réponses doivent reconnaître la différence entre la soutenabilité en général (qui dépasse le périmètre de ce guide) et le numérique responsable. | P2 | 2 |
 | Les différents critères environnementaux et sociétaux couverts doivent être communiqués.<br>Pour les services numériques (ou unités fonctionnelles), les critères environnementaux suivants sont fortement recommandés :<br>• Changement climatique (kg d'équivalent CO₂)<br>• Appauvrissement des ressources abiotiques minérales (kg Sb eq)<br>• Épuisement des ressources abiotiques fossiles<br>• Acidification (mol H+ eq)<br>• Émissions de particules fines (DALY)<br>• Pénurie d'eau ou utilisation de l'eau (litres d'eau bleue ou brune)<br>• Rayonnement ionisant (kBq U235 eq)<br>*<u>Note</u> : conformément au PEF, 80 % de l'empreinte normalisée doit être couverte. Par conséquent, l'empreinte doit être calculée sur la base des 16 critères du PEF et la sélection doit être effectuée uniquement pour la communication.* | P2 | 2 |
 | Les indicateurs de biodiversité doivent être communiqués conformément à la CSRD. La manière dont ils sont calculés doit être transparente, afin d'éviter une stratégie basée uniquement sur la décarbonation. | P2 | 2 |
 | La base de données des hypothèses et des impacts, les facteurs d'émission et les autres données d'entrée sont pris en compte pour le calcul de l'empreinte et sont documentés. | P2 | 2 |
 | Les outils utilisés pour évaluer l'empreinte sont communiqués. | P3 | 1 |
-| Le champ couvert par l'évaluation de l'empreinte doit être précisé (par exemple, lieu de travail numérique, centres de données, cloud, réseau). Les règles de catégorie de produit (PCR) doivent a minima être respectées. | P3 | 1 |
+| Le champ couvert par l'évaluation de l'empreinte doit être précisé (par exemple, terminaux, centres de données, cloud, réseau). Les règles de catégorie de produit (PCR) doivent a minima être respectées. | P3 | 1 |
 | Dimension sociétale : L'analyse du cycle de vie sociétal (ACVS) doit être encouragée afin de prendre également en compte les impacts sociétaux (droits de l'homme, travail forcé, esclavage moderne, travail des enfants/accès à l'éducation). | P3 | 1 |
 
 ## 3.3 Comment communiquez-vous l'empreinte de vos produits et services informatiques ? Et à quelle fréquence ? {#q3-3}

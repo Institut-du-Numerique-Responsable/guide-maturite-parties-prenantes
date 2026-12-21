@@ -44,7 +44,7 @@ If IT is a great way to share information and communicate worldwide, it can also
 
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 20 points) |
 |---|---|---|
-| Accessibility topics are known to be specific in IT and are not limited to those associated with physical disabilities. Training to raise awareness of accessibility is given in order to encourage an inclusive culture. Specific references exist, they are known and respected in setting accessibility standards in a digital service used in the organisation. This internal reference can be included in the ecodesign process. | P1 | 6 |
+| Accessibility topics are known to be specific in IT and are not limited to those associated with physical disabilities. Training to raise awareness of accessibility is given in order to encourage an inclusive culture. Specific frameworks exist, they are known and respected in setting accessibility standards in a digital service used in the organisation. This internal framework can be included in the ecodesign process. | P1 | 6 |
 | Staff are trained and certified in digital accessibility. The number of employees trained and certified is declared | P1 | 6 |
 | Regulation about digital accessibility (EU Accessibility Act) is known and respected. For example: accessibility rates of internal tools or website are declared. | P2 | 3 |
 | The opportunity to have contributions from training organisations that contribute to improving employment access, reinsertion, or continuous training shall be considered. This opportunity embraces digital inclusion, employee’ diversity and apprenticeships. Example: Simplon Association in France. | P2 | 3 |

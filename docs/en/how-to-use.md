@@ -24,7 +24,7 @@ Some answers from evaluated stakeholders could be that they intend to progress o
 
 For any candidate, it is not realistic to reach a perfect 100% for maturity on each - or even on any - of the 10 families of questions and criteria. Some criteria are demanding and fulfilled only in the long term.
 
-The principle was that a criterion that could be fulfilled now or in the near future, should be a subject of the questionnaire. We can illustrate this principle with the TCO eco-label applied to network equipment: even if there is no equipment certified in 2024, three years after the introduction of the requirements for networks in this eco-label, we strongly recommend asking manufacturers for this eco-label in order to encourage them to get certification.
+The principle was that a criterion that could be fulfilled now or in the near future, should be a subject of the questionnaire. We can illustrate this principle with eco-labels applied to network equipment: in 2024, no network equipment was TCO certified, three years after the introduction of network requirements in this eco-label. We nevertheless strongly recommend asking manufacturers for a type I eco-label as defined in the ISO 14024 standard (EPEAT, for example, covers network equipment) in order to encourage them to get certification.
 
 ## Request For Information (RFI) to anticipate call for tenders
 

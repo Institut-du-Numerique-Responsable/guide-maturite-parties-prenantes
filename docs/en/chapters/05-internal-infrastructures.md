@@ -42,7 +42,7 @@ The Design phase is a critical step that defines a large part of the environment
 | Its initiative is also extended to its stakeholders and suppliers. | P3 | 1 |
 | The PUE is communicated with information that enables the estimation of performance from it: location (or external annual average temperature), Tiering level (for security as defined by the Uptime Institute), the age of the Data Centre, weather correction, the IT load (proportion of real power used for IT including network and servers, compared to the maximum capacity). | P3 | 1 |
 | The PUE shall be communicated with a reference curve, PUE as a function of IT load to enable comparison of measured values to the theoretical one. | P3 | 1 |
-| This curve shall have been verified at the delivery of the Data Centre, using variable resistances in place of servers in the bays. The measure should be done with external temperature representative for an average annual air temperature. | P3 | 1 |
+| This curve shall have been verified at the delivery of the Data Centre, using variable resistances in place of servers in the bays. The measure should be done with external temperature representative for an average annual air temperature. Two measurements are needed: one with free cooling enabled and one with free cooling inhibited; without the second one, the performance of the chillers is not verified. | P3 | 1 |
 | For Fire protection systems, low impact technologies are deployed; for example: fogging instead of FM200 gas. | P3 | 1 |
 
 ## 5.2 How is Sustainable IT integrated into the design and management of the internal network (LAN) infrastructures and facilities? {#q5-2}
@@ -75,8 +75,8 @@ Like any IT equipment, physical assets such as servers are responsible for a lar
 | The Data Center owner shall indicate how many times the network systems are duplicated for back-up and security policy. | P1 | 3 |
 | The energy consumption of servers must be identified and separated from other sources of consumption, with specific means (for example PDU). | P2 | 2 |
 | Virtualization of servers shall be deployed, and the virtualization rate shall be monitored. | P2 | 2 |
-| Unused machines and virtual machines must be identified. Their detection shall trigger a decommissioning process including end users. | P2 | 2 |
-| The lifespan of servers shall be at least 7 years; 10 years is possible and recommended. | P2 | 2 |
+| Unused physical and virtual machines must be identified. Their detection shall trigger a decommissioning process including end users. | P2 | 2 |
+| The lifespan of servers shall be at least 7 years; 10 years or more is possible and recommended, for example by assigning the oldest servers to the least critical services. | P2 | 2 |
 | Using refurbished servers shall be promoted. | P2 | 2 |
 | Urbanization must be done to avoid hot points that will require a reduction in the setting of blown cold air. | P3 | 1 |
 | The efficiency of the urbanization should be verified regularly specific means such as thermal cameras. Air leakages and hot points must be avoided. | P3 | 1 |
@@ -93,7 +93,7 @@ Like any IT equipment, network physical assets such as switches and routers are 
 
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 18 points) |
 |---|---|---|
-| Relevant Eco-labels must be requested in the Calls for Tender for network equipment: switches, routers, Wi-Fi hotspot, etc. TCO is highly recommended since it is the first eco-label to cover network equipment. 80+ and Energy star which consider only energy performance are useful to promote energy savings, but they are not sufficient. It is highly recommended to request a label of type 1 as defined in the ISO14024 standard. | P1 | 4 |
+| Relevant Eco-labels must be requested in the Calls for Tender for network equipment: switches, routers, Wi-Fi hotspot, etc. EPEAT, a type I eco-label that covers network equipment, is recommended. 80+ and Energy star which consider only energy performance are useful to promote energy savings, but they are not sufficient. It is highly recommended to request a label of type 1 as defined in the ISO14024 standard. | P1 | 4 |
 | The DPP (Digital Product Passport) is requested and considered in the selection process. It must conform to the framework of the DPP EU regulation published on 13th June 2024, “Setting of eco-design requirements for sustainable products”. | P1 | 4 |
 | An action plan for increasing the lifespan of network equipment by reducing its speed of obsolescence (by, for example, limiting the bandwidth requested inside the organisation) shall be set up and communicated. | P1 | 4 |
 | The lifespan of network equipment (routers, Wi-Fi, switches, etc..) must be known and declared. | P2 | 2 |

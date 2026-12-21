@@ -4,7 +4,7 @@ In this chapter we propose the following definition for Digital Workplace, that 
 
 The Digital Workplace includes all the equipment and services necessary for the digital work of any employee of the organisation. Are included in the Digital Workplace:
 
-- associated user equipment and network consumption;
+- associated user equipment;
 - access and security services;
 - communication and collaboration services;
 - shared equipment;
@@ -53,7 +53,7 @@ Efficient action can be achieved to limit the impacts of IT equipment by selecti
 | Both environmental and societal criteria are considered in the requested eco-labels. | P2 | 2 |
 | Regulation is respected by requesting the Carbon footprint of the product. | P2 | 2 |
 | Functional economy is promoted, through leasing or DaaS (Device as a Service) for example, unless ownership demonstrates a lower Total Cost of Ownership and a longer lifespan. | P2 | 2 |
-| The integration of recycled components or raw material in any new equipment, must be requested, differenciating metals and plastics. | P2 | 2 |
+| The integration of recycled components or recycled raw materials in any new equipment, must be requested, differenciating metals and plastics. | P2 | 2 |
 | Default configuration of Operating Systems (for sleeping modes for example) are parameterized and cannot be modified by end users unless they have administration rights. | P3 | 1 |
 
 ## 7.3 More specifically, what do you do to increase the lifespan of IT equipment? {#q7-3}
@@ -89,7 +89,7 @@ Obsolescence leads to the renewal of IT equipment more often than would be neces
 | OS or software suppliers are asked to separate security updates from functionality updates, with the ability to install only the security ones. | P1 | 5 |
 | Open Source solutions, like open hardware, are also an opportunity to fight obsolescence. They should be promoted inside the organisation. | P1 | 5 |
 | During the delivery of a new equipment, initiatives exist to make the end user aware of the environmental and societal footprint of this equipment. | P2 | 3 |
-| Policy and actions are in place to fight the three types of obsolescence:<br>• Psychological & societal obsolescence: by working on awareness and telling new stories.<br>• Software obsolescence: by promoting Open Source and Operating Systems with long term support – a minimum of 7 years is line with the German regulation.<br>• Hardware obsolescence: by promoting software ecodesign, capacity to upgrade the hardware (change CPU, add RAM capacities with free slots, for example). | P2 | 3 |
+| Policy and actions are in place to fight the three types of obsolescence:<br>• Psychological & societal obsolescence: by working on awareness and on new narratives.<br>• Software obsolescence: by promoting Open Source and Operating Systems with long term support – a minimum of 7 years is line with the German regulation.<br>• Hardware obsolescence: by promoting software ecodesign, capacity to upgrade the hardware (change CPU, add RAM capacities with free slots, for example). | P2 | 3 |
 
 ## 7.5 What are the best and specific practices that you adopt for printing? {#q7-5}
 

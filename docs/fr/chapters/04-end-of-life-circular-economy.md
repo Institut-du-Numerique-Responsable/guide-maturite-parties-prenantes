@@ -32,7 +32,7 @@ Des réglementations spécifiques existent, au moins dans ces pays.
 
 ### Raison d'être
 
-Avec un trafic illégal concernant 70 % des DEEE, malgré les réglementations existantes, se conformer à la réglementation n'est pas suffisant pour protéger l'image de marque d'une organisation : bien qu'elles se soient conformées à la réglementation, certaines grandes entreprises ont été impliquées dans des scandales en raison de la défaillance de leur chaîne de valeur aval. 
+Avec un trafic illégal concernant 70 % des DEEE, malgré les réglementations existantes, se conformer à la réglementation n'est pas suffisant pour protéger l'image de marque d'une organisation : bien qu'elles soient conformes à la réglementation, certaines grandes entreprises ont été impliquées dans des scandales en raison de la défaillance de leur chaîne de valeur aval. 
 
 Aller au-delà de la réglementation est une opportunité de développer l'économie circulaire et la souveraineté avec le concept de « mines urbaines ».
 
@@ -46,20 +46,20 @@ Aller au-delà de la réglementation est une opportunité de développer l'écon
 | L'organisation est consciente des problèmes de traçabilité et s'implique dans la traçabilité, par exemple en ayant un compte « Trackdéchets » en France (<https://trackdechets.beta.gouv.fr/>). | P2 | 4 |
 | Pour les entreprises internationales, la traçabilité est assurée pour tous les pays. | P2 | 4 |
 | Au niveau national, la traçabilité est assurée pour tous les sites. | P3 | 2 |
-| L'organisation est en mesure d'indiquer le taux de réutilisation de ses équipements informatiques après leur départ de l'organisation. Cette information est au moins demandée au fabricant, au courtier, à l'organisme de reconditionnement ou aux associations ou organisations qui reçoivent des équipements en cadeau.<br>Indicateur : taux de réutilisation effectif. | P3 | 2 |
+| L'organisation est en mesure d'indiquer le taux de réutilisation de ses équipements informatiques après leur départ de l'organisation. Cette information est au moins demandée au fabricant, au mandataire, à l'organisme de reconditionnement ou aux associations ou organisations qui reçoivent des équipements en cadeau.<br>Indicateur : taux de réutilisation effectif. | P3 | 2 |
 | L'organisation doit demander le taux de recyclage effectif des équipements qui ne peuvent pas être réutilisés. Pour le recyclage, une nomenclature est demandée : pour une quantité d'équipements retournés, quelle est la quantité de plastique recyclée et quelle est la quantité de métal recyclée (idéalement par métal spécifique) ? | P3 | 2 |
 | L'organisation a lancé des initiatives pour collecter les DEEE (certains types de DEEE) de son personnel. | P3 | 3 |
-| L'organisation est consciente que les DEEE constituent une réelle opportunité de promouvoir l'économie locale et circulaire. Par exemple, les entreprises adaptées (EA) peuvent effectuer la collecte des équipements. Elles sont également en mesure d'effectuer des tests de fonctionnement, des réparations ou des effacements de mémoire. | P3 | 3 |
+| L'organisation est consciente que les DEEE constituent une réelle opportunité de promouvoir l'économie locale et circulaire. Par exemple, les entreprises adaptées (EA) et les entreprises d'insertion (EI) peuvent effectuer la collecte des équipements. Elles sont également en mesure d'effectuer des tests de fonctionnement, des réparations ou des effacements de mémoire. | P3 | 3 |
 
 ## 4.3 Quelles actions le fournisseur entreprend-il pour réduire la quantité de DEEE qu'il génère ? {#q4-3}
 
 ### Raison d'être
 
-Le DEEE qui a l'empreinte la plus faible est celui qui n'est pas produit. Par conséquent, la principale priorité doit être de réduire la quantité de DEEE générés par l'organisation.
+Le DEEE qui a l'empreinte la plus faible est celui qui n'est pas produit. Par conséquent, la priorité doit être de réduire la quantité de DEEE générés par l'organisation.
 
 ### Critères d'évaluation
 
 | Critère d'évaluation | Priorité recommandée | Pondération proposée (total = 24 points) |
 |---|---|---|
-| L'organisation a lancé des sessions de sensibilisation ou d'information pour que ses employés sachent que l'entretien des équipements et leur maintien en état de fonctionnement est la principale priorité pour réduire l'empreinte environnementale des technologies de l'information. | P1 | 12 |
+| L'organisation a lancé des sessions de sensibilisation ou d'information pour que ses employés sachent que l'entretien des équipements et leur maintien en état de fonctionnement est la priorité pour réduire l'empreinte environnementale des technologies de l'information. | P1 | 12 |
 | L'organisation a lancé des actions pour faciliter la réparation du matériel informatique : par exemple, un repair café, une assistance technique interne ou externe, etc. | P1 | 12 |
