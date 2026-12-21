@@ -4,7 +4,7 @@ Dans ce chapitre, nous proposons la définition suivante de l'espace de travail 
 
 L'espace de travail numérique comprend tous les équipements et services nécessaires au travail numérique de tout employé de l'organisation. Sont inclus dans l'espace de travail numérique :
 
-- les équipements de l'utilisateur et la consommation du réseau ;
+- les équipements de l'utilisateur ;
 - les services d'accès et de sécurité ;
 - les services de communication et de collaboration ;
 - les équipements partagés ;
@@ -16,7 +16,7 @@ L'espace de travail numérique comprend tous les équipements et services néces
 - Quels sont les critères environnementaux et sociétaux requis, ou les meilleures pratiques déployées, pour réduire l'empreinte des équipements informatiques ?
 - Plus précisément, que faites-vous pour augmenter la durée de vie des équipements informatiques ?
 - Que faites-vous pour lutter contre les différents types d'obsolescence ?
-- Quelles sont les meilleures pratiques que vous respectez spécifiquement que vous adoptez en matière d'impression ?
+- Quelles sont les meilleures pratiques que vous adoptez en matière d'impression ?
 - Comment adapter le matériel informatique aux personnes en situation de handicap ou ayant des besoins d'adaptation spécifiques ?
 
 ## 7.1 Quelle est votre politique de développement durable et quel est votre plan d'action pour réduire le nombre d'équipements informatiques ? {#q7-1}
@@ -47,13 +47,13 @@ Des mesures efficaces peuvent être prises pour limiter l'impact des équipement
 |---|---|---|
 | Des critères environnementaux sont demandés et contribuent au processus de sélection lors des appels d'offres (pour les contrats de location et d'achat). | P1 | 3 |
 | Un guide des achats numérique responsable est connu et respecté ; par exemple, le GANR de la DINum (Direction interministérielle du numérique). | P1 | 3 |
-| Les Les écolabels pertinents, couvrant l'ensemble du cycle de vie de l'équipement (matières premières, fabrication, indice de réparation, indice de protection, capacité de démantèlement et de recyclage) sont connus et demandés en tenant compte des spécificités de l'équipement.<br>Au niveau mondial, EPEAT et TCO sont les labels écologiques les plus pertinents. Les labels Energy Star et 80+ ne sont pas considérés comme suffisants (même s'ils sont intégrés dans TCO et EPEAT) car ils ne prennent en compte que la performance énergétique pendant la phase d'utilisation. | P1 | 3 |
+| Les écolabels pertinents, couvrant l'ensemble du cycle de vie de l'équipement (matières premières, fabrication, indice de réparation, indice de protection, capacité de démantèlement et de recyclage) sont connus et demandés en tenant compte des spécificités de l'équipement.<br>Au niveau mondial, EPEAT et TCO sont les labels écologiques les plus pertinents. Les labels Energy Star et 80+ ne sont pas considérés comme suffisants (même s'ils sont intégrés dans TCO et EPEAT) car ils ne prennent en compte que la performance énergétique pendant la phase d'utilisation. | P1 | 3 |
 | La sélection des équipements informatiques se fait en reconnaissant les initiatives prises par les entreprises pour prendre en compte et réduire l'empreinte environnementale et sociétale de leurs produits en ce qui concerne l'extraction des matières premières, par exemple en contribuant à la Responsible Minerals Initiative (RMI). Le résultat concret d'une telle initiative doit être quantifié et déclaré. Par exemple, combien d'enfants ne travaillent plus dans les mines et vont désormais à l'école, comment et de combien la consommation d'eau a été réduite, etc. | P1 | 3 |
 | Il est interdit d'avoir des batteries soudées dans les équipements portables. | P2 | 2 |
 | Les critères environnementaux et sociétaux sont pris en compte dans les écolabels demandés. | P2 | 2 |
 | La réglementation est respectée en demandant l'empreinte carbone du produit. | P2 | 2 |
 | L'économie fonctionnelle est encouragée, par le biais de la location ou du DaaS (Device as a Service) par exemple, à moins que la propriété ne démontre un coût total de possession plus faible et une durée de vie plus longue. | P2 | 2 |
-| L'intégration de composants recyclés ou de matières premières dans tout nouvel équipement doit être demandée, en distinguant les métaux et les plastiques. | P2 | 2 |
+| L'intégration de composants recyclés ou de matières premières recyclées dans tout nouvel équipement doit être demandée, en distinguant les métaux et les plastiques. | P2 | 2 |
 | La configuration par défaut des systèmes d'exploitation (pour les modes de veille par exemple) est paramétrée et ne peut être modifiée par les utilisateurs finaux à moins qu'ils ne disposent de droits d'administration. | P3 | 1 |
 
 ## 7.3 Plus précisément, que faites-vous pour augmenter la durée de vie des équipements informatiques ? {#q7-3}
@@ -87,11 +87,11 @@ L'obsolescence conduit à renouveler le matériel informatique plus souvent qu'i
 | Critère d'évaluation | Priorité recommandée | Pondération proposée (total = 16 points) |
 |---|---|---|
 | Les fournisseurs de systèmes d'exploitation ou de logiciels sont invités à séparer les mises à jour de sécurité des mises à jour de fonctionnalité, avec la possibilité de n'installer que les mises à jour de sécurité. | P1 | 5 |
-| Les solutions à code source ouvert (open source), comme le matériel ouvert (open source), sont également une occasion de lutter contre l'obsolescence. Il convient de les promouvoir au sein de l'organisation. | P1 | 5 |
+| Les solutions à code source ouvert (open source), comme le matériel ouvert (open hardware), sont également une occasion de lutter contre l'obsolescence. Il convient de les promouvoir au sein de l'organisation. | P1 | 5 |
 | Lors de la livraison d'un nouvel équipement, des initiatives existent pour sensibiliser l'utilisateur final à l'empreinte environnementale et sociétale de cet équipement. | P2 | 3 |
-| Des politiques et des actions sont en place pour lutter contre les trois types d'obsolescence :<br>• Obsolescence psychologique et sociétale : en travaillant sur la sensibilisation et en racontant de nouvelles histoires.<br>• Obsolescence logicielle : en promouvant les logiciels libres et les systèmes d'exploitation avec un soutien à long terme - au minimum 7 ans conformément à la réglementation allemande.<br>• Obsolescence matérielle : en promouvant l'écoconception des logiciels, la capacité de mise à niveau du matériel (changement de microprocesseur (CPU), ajout de capacités de mémoire vive avec des emplacements libres, par exemple). | P2 | 3 |
+| Des politiques et des actions sont en place pour lutter contre les trois types d'obsolescence :<br>• Obsolescence psychologique et sociétale : en travaillant sur la sensibilisation et sur de nouveaux récits.<br>• Obsolescence logicielle : en promouvant les logiciels libres et les systèmes d'exploitation avec un soutien à long terme - au minimum 7 ans conformément à la réglementation allemande.<br>• Obsolescence matérielle : en promouvant l'écoconception des logiciels, la capacité de mise à niveau du matériel (changement de microprocesseur (CPU), ajout de capacités de mémoire vive avec des emplacements libres, par exemple). | P2 | 3 |
 
-## 7.5 Quelles sont les meilleures pratiques que vous respectez spécifiquement que vous adoptez en matière d'impression ? {#q7-5}
+## 7.5 Quelles sont les meilleures pratiques que vous adoptez en matière d'impression ? {#q7-5}
 
 ### Raison d'être
 

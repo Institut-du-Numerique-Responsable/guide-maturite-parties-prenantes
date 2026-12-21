@@ -23,9 +23,9 @@ Enfin, certains critères peuvent ne pas être satisfaits aujourd'hui, mais le c
 
 ## Accélération
 
-En travaillant d'abord sur la maturité, l'INR vise à accélérer la prise de conscience de toutes les entreprises et départements informatiques de leurs propres empreintes, et à les inciter non seulement à demander à leurs fournisseurs de communiquer leurs empreintes, mais aussi à adopter les normes et les meilleures pratiques qui permettent de les réduire. 
+En travaillant d'abord sur la maturité, l'INR vise à accélérer la prise de conscience de toutes les entreprises et directions informatiques de leurs propres empreintes, et à les inciter non seulement à demander à leurs fournisseurs de communiquer leurs empreintes, mais aussi à adopter les normes et les meilleures pratiques qui permettent de les réduire. 
 
-Lancer une évaluation des fournisseurs est un moyen clair d'influencer et d'améliorer la maturité RSE d'abord, et la performance ensuite ; ce guide vise à faciliter la tâche des demandeurs. Les demandeurs peuvent être des entreprises utilisatrices finales ; dans ce cas, le service informatique et le service des achats doivent collaborer à cette initiative d'évaluation. Les demandeurs peuvent également être des entreprises informatiques qui souhaitent influencer leurs propres chaînes de valeur ; dans ce cas également, les services d'achat devront être impliqués.
+Lancer une évaluation des fournisseurs est un moyen clair d'influencer et d'améliorer la maturité numérique responsable d'abord, et la performance ensuite ; ce guide vise à faciliter la tâche des demandeurs. Les demandeurs peuvent être des entreprises utilisatrices finales ; dans ce cas, le service informatique et le service des achats doivent collaborer à cette initiative d'évaluation. Les demandeurs peuvent également être des entreprises informatiques qui souhaitent influencer leurs propres chaînes de valeur ; dans ce cas également, les services d'achat devront être impliqués.
 
 En synthétisant et en harmonisant les critères d'évaluation de la maturité des parties prenantes en matière de numérique responsable, l'INR souhaite également permettre aux fournisseurs de répondre plus rapidement aux questionnaires de leurs clients. Si tous les clients adoptent le même modèle pour leurs questionnaires, il sera plus facile pour les fournisseurs de répondre avec des réponses similaires.
 
@@ -43,7 +43,9 @@ Il existe de nombreux guides qui résument déjà les meilleures pratiques :
 - **Guides sur l'écoconception des services numériques :**
     - le GR491 de l'INR : <https://gr491.isit-europe.org/>
     - le RGESN de l'Arcep et de l'Arcom : <https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/>
+- **Écoconception et cybersécurité :**
+    - « Écoconception et cybersécurité : guide de mise en application », Cyber4Tomorrow (mouvement porté par le Campus Cyber et Numeum), sur les synergies et les divergences entre écoconception et cybersécurité : <https://cyber4tomorrow.fr/actions/ecoconception-et-cybersecurite-guide-de-mise-en-application/>
 
-L'un des objectifs de ce document est de faire connaître ces guides aux départements informatiques, aux achats informatiques, aux entreprises du numérique et de les rendre opérationnels dans ces organisations. Les critères peuvent être adaptés ou sélectionnés en fonction des spécificités de chaque organisation qui créera son propre référentiel.
+L'un des objectifs de ce document est de faire connaître ces guides aux directions informatiques, aux achats informatiques, aux entreprises du numérique et de les rendre opérationnels dans ces organisations. Les critères peuvent être adaptés ou sélectionnés en fonction des spécificités de chaque organisation qui créera son propre référentiel.
 
 Il contribuera à l'intégration de l'initiative numérique responsable dans la stratégie RSE globale de l'organisation.

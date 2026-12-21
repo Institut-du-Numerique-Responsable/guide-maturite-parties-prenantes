@@ -25,7 +25,7 @@ Par conséquent, bien que le bon sens soit utile, il n'est pas suffisant. Des co
 | La différence entre la sensibilisation (les problèmes sont compris), la formation (les solutions sont connues), les compétences (les solutions sont appliquées) et la certification (les connaissances sont vérifiées) est reconnue. | P2 | 5 |
 | Les certifications sont délivrées par des organismes indépendants et qualifiés ou, dans le cas d'une certification interne, les critères de certification sont transparents et communiqués. | P2 | 5 |
 | Les cadres et les cadres supérieurs sont également formés (et pas seulement sensibilisés) aux principes fondamentaux du numérique responsable. | P2 | 5 |
-| Nombre de personnes sensibilisées.<br>Nombre de personnes formées.<br>Nombre de personnes certifiées.<br>Nombre d'experts reconnus.<br>Au sein de l'organisation globale d'une part et pour la mission spécifique (ou le département informatique spécifique) d'autre part. | P3 | 2 |
+| Nombre de personnes sensibilisées.<br>Nombre de personnes formées.<br>Nombre de personnes certifiées.<br>Nombre d'experts reconnus.<br>Au sein de l'organisation globale d'une part et pour la mission spécifique (ou la direction informatique concernée) d'autre part. | P3 | 2 |
 | Tous les nouveaux arrivants sont sensibilisés au numérique responsable lors des journées d'accueil ou d'intégration. | P3 | 2 |
 | Compétence : proportion de personnes qui déclarent appliquer les connaissances acquises lors de la formation dans leur travail quotidien. | P3 | 2 |
 | Un plan de formation existe afin d'assurer la mise à niveau des compétences. | P3 | 2 |

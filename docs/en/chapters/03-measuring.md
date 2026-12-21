@@ -34,13 +34,13 @@ The evaluation of any environmental and societal footprint must reflect the glob
 | Evaluation criterion | Recommended priority | Proposed weighting (total = 18 points) |
 |---|---|---|
 | To cover the ecosystem (stakeholders) it is mandatory to take into account not only direct impacts (energy consumption, accessibility) but also indirect ones (generally the most significant, relative to mining, manufacturing or e-waste). Example of indirect impacts: Scope 3 GHG emissions, toxicities and acidification of biotope due to mining, or toxicities due to recycling of WEEE. | P1 | 4 |
-| A systemic methodology has to be adopted: at least carbon balance, multicriteria (simplified) LCA is highly recommended. | P1 | 3 |
+| A systemic methodology has to be adopted: a multicriteria (simplified) LCA is recommended or, at least and failing that, a carbon footprint assessment. | P1 | 3 |
 | Specificities of digital shall be considered. The answers must recognize the difference between general sustainability (that is wider than the perimeter of this guide) and Sustainable IT. | P2 | 2 |
 | The different environmental and societal criteria covered shall be communicated. For Digital services (or function units), the following environmental criteria are highly recommended:<br>• Climate change (kg CO₂ equivalent)<br>• Mineral abiotic resources depletion (kg Sb eq)<br>• Fossil abiotic resources depletion<br>• Acidification (mol H+ eq)<br>• Fine particulate emissions (DALY)<br>• Water scarcity or water usage (liters of blue or brown water)<br>• Ionizing radiation (kBq U235 eq) Note: in line with the PEF, 80% of the normalized footprint should be covered. Consequently, the footprint shall be computed on the 16 criteria of the PEF and the selection should be done only for the communication. | P2 | 2 |
 | Biodiversity indicators should be communicated in line with CSRD. The way in which they are computed shall be transparent, in order to avoid a strategy based only on decarbonization. | P2 | 2 |
 | Hypothesis & impacts data basis, emission factors and other input data shall be taken into account for the footprint computation and documented. | P2 | 2 |
 | Tools used to evaluate the footprint shall be communicated. | P3 | 1 |
-| The scope covered by the footprint evaluation must be specified (E.g. Digital workplace, data centres, cloud, network). At least PCR standards shall be respected. | P3 | 1 |
+| The scope covered by the footprint evaluation must be specified (E.g. end-user devices, data centres, cloud, network). At least PCR standards shall be respected. | P3 | 1 |
 | Societal dimension: SLCA (Societal Life Cycle Assessment) shall be promoted to consider also societal impacts (Human Rights, forced labor, modern slavery, children labor/education access). | P3 | 1 |
 
 ## 3.3 How do you communicate your footprint from IT? And how often? {#q3-3}

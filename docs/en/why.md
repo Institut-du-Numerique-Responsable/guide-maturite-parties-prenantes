@@ -25,7 +25,7 @@ Finally, some criteria may not be satisfied today, but the maturity concept enab
 
 By working on maturity first, the Institute for Sustainable IT aims to accelerate the awareness of all IT companies and IT departments of their own footprints, and to urge them not only to ask their suppliers to communicate their footprints but also to adopt the standards and best practices that reduce them.
 
-Launching an evaluation of suppliers is a clear way to influence and improve ESG maturity first, and later performance; this guide aims to make it easier for requesters to do this. Requesters can be final user companies; in this case **both IT department and Procurement services have to work together** in this evaluation initiative. Requesters can also be IT companies that want to influence their own value chains, and again Procurement will have to be involved.
+Launching an evaluation of suppliers is a clear way to influence and improve Sustainable IT maturity first, and later performance; this guide aims to make it easier for requesters to do this. Requesters can be final user companies; in this case **both IT department and Procurement services have to work together** in this evaluation initiative. Requesters can also be IT companies that want to influence their own value chains, and again Procurement will have to be involved.
 
 By synthesizing and harmonizing the criteria for evaluating the maturity of stakeholders in Sustainable IT, the INR/ISIT also wants to make it faster for suppliers to respond to their clients’ questionnaires. If all clients adopt the same template for their questionnaires, it will be easier for suppliers to respond with similar answers.
 
@@ -43,6 +43,8 @@ Many guides already sum up best practices:
 - **Guides more specific to the eco-design of digital services, available in English:**
     - the GR491 from the Institute for Sustainable IT: <https://gr491.isit-europe.org/>
     - the RGESN from ARCEP/ARCOM: <https://en.arcep.fr/uploads/tx_gspublication/general_policy_framework_for_the_ecodesign_of_digital_services_version_2024.pdf>
+- **Eco-design and cybersecurity (in French only):**
+    - “Écoconception et cybersécurité : guide de mise en application”, Cyber4Tomorrow (a movement led by Campus Cyber and Numeum), on the synergies and differences between eco-design and cybersecurity: <https://cyber4tomorrow.fr/actions/ecoconception-et-cybersecurite-guide-de-mise-en-application/>
 
 One objective of this document is clearly to make these guides known to IT departments and IT companies and make them operational in these organisations. These referentials can be tuned to suit the specifics of each organisation that will create its own referential.
 

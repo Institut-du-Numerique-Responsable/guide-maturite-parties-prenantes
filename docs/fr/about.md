@@ -11,7 +11,7 @@ Institutes for Sustainable IT – INR / ISIT
 - Institut du Numérique Responsable (INR).
 - European Institutes for Sustainable IT (ISIT).
 
-## Révision
+## Relecteurs
 
 - AGIT – *Romuald Ribault*.
 - ADEME – *Thomas De Latour*.
@@ -70,7 +70,7 @@ Institutes for Sustainable IT – INR / ISIT
 - Euroclear : Camila Santos De Matos.
 - ING : Thierry Parmentier, Johan Smessaert.
 
-**Remerciements** : nous remercions chaleureusement chacun des participants pour leur contribution à cet outil.
+**Remerciements** : nous remercions en premier lieu les relecteurs, puis chaleureusement chacun des participants, pour leur contribution à cet outil.
 
 ## Historique des versions
 
