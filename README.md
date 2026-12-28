@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇬🇧 [English version](README.en.md)
+
 # Guide de maturité numérique responsable des parties prenantes
 
 **Évaluer et influencer la maturité numérique responsable de ses parties prenantes** (fournisseurs, prestataires, partenaires) : 10 familles de critères, 48 questions ouvertes, une grille pondérée. Rapport public du groupe de travail de l'[Institut du Numérique Responsable](https://institutnr.org) (INR) et des European Institutes for Sustainable IT (ISIT).
