@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
 # Guide de maturité numérique responsable des parties prenantes
 
 **Évaluer et influencer la maturité numérique responsable de ses parties prenantes** (fournisseurs, prestataires, partenaires) : 10 familles de critères, 48 questions ouvertes, une grille pondérée. Rapport public du groupe de travail de l'[Institut du Numérique Responsable](https://institutnr.org) (INR) et des European Institutes for Sustainable IT (ISIT).
