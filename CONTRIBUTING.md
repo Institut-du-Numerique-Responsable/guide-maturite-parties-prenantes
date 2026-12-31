@@ -4,6 +4,8 @@ Le guide est écrit en **Markdown** dans ce dépôt. À chaque modification vali
 
 Vous contribuez depuis votre navigateur, sans rien installer.
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## 1. Signaler un problème ou proposer une idée
 
 Ouvrez une [issue](https://github.com/Institut-du-Numerique-Responsable/guide-maturite-parties-prenantes/issues/new/choose) et choisissez le modèle : **correction**, **évolution d'un critère** ou **traduction**. C'est le plus simple si vous ne souhaitez pas modifier le texte vous-même.
