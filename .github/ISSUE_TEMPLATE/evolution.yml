@@ -14,7 +14,7 @@ body:
     id: proposition
     attributes:
       label: Proposition
-      description: Critère actuel, critère proposé, priorité (P1 à P3) et pondération. Rappel : chaque chapitre totalise 100 points.
+      description: "Critère actuel, critère proposé, priorité (P1 à P3) et pondération. Rappel : chaque chapitre totalise 100 points."
     validations:
       required: true
   - type: textarea
@@ -22,5 +22,13 @@ body:
     attributes:
       label: Justification
       description: Retour d'usage, réglementation, référentiel ou étude à l'appui (avec source).
+    validations:
+      required: true
+  - type: input
+    id: ia
+    attributes:
+      label: IA utilisée pour préparer cette issue
+      description: Outil et modèle avec sa version. Sans IA, écrivez « aucune ».
+      placeholder: Claude Code, Claude Opus 5.6
     validations:
       required: true
