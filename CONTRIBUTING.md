@@ -52,6 +52,16 @@ Le contrôle automatique (`python scripts/guide.py check`) vérifie ces règles 
 - En français : « numérique responsable », « écoconception », « RSE », « devoir de vigilance », espaces insécables avant `: ; ? !` laissées au rendu.
 - Pas de donnée interne d'entreprise, de nom de client ni d'information confidentielle : le dépôt est public.
 
+### Usage de l'IA
+
+Vous avez utilisé un outil d'IA pour préparer une issue, une pull request ou une analyse (audit, rapport, résultat de scan) ? Indiquez dans la description :
+
+- l'outil et le modèle, avec sa version, par exemple « Claude Code, Claude Opus 5.6 » ou « Ollama, qwen3-coder 30B » ;
+- son rôle : recherche, rédaction, code, traduction ou analyse ;
+- ce que vous avez relu ou testé vous-même.
+
+Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous proposez. Citez l'outil dans la description, sans l'ajouter comme auteur ou coauteur des commits.
+
 ## 4. Relecture et validation
 
 ```
